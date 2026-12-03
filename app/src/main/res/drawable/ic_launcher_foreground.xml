@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLC 모듈 + 주고받는 화살표 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- PLC 본체 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32 L60,32 L60,76 L30,76 Z" />
+    <!-- LED / 단자 -->
+    <path
+        android:fillColor="#00646E"
+        android:pathData="M35,38 L55,38 L55,46 L35,46 Z M35,52 L39,52 L39,56 L35,56 Z M43,52 L47,52 L47,56 L43,56 Z M51,52 L55,52 L55,56 L51,56 Z M35,62 L55,62 L55,70 L35,70 Z" />
+    <!-- 화살표 (폰 → PLC, PLC → 폰) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M82,44 L70,44 L70,40 L63,46 L70,52 L70,48 L82,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,60 L76,60 L76,56 L83,62 L76,68 L76,64 L64,64 Z" />
+</vector>
